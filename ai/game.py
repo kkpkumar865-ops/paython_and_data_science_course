@@ -13,14 +13,52 @@ fruit_dict = {
     "Pineapple":7
 }
 
-easy_lavel = r.sample(list(fruit_dict.items()), 3)
 medium_lavel = r.sample(list(fruit_dict.items()), 6)
 hard_lavel = r.sample(list(fruit_dict.items()), 10)
 
+class Game:
 
-print("Dict of fruit => ", fruit_dict)
-print("Random Value => ", medium_lavel)
+    def __init__(self):
+        self.score = 0
 
+    def choose(self, data):
+        self.data = data
+        # print("pressNummber => ", self.data)
+        print('/------------ WELCOME TO THE GAME -----------/')
+        print("Please choose any number: ")
+        print("Press 1 For Easy Lavel")
+        print("Press 2 For Medium level ")
+        print("Press 3 For Hard level ")
+        print("")
+        
+        self.enter_number = int(input("Choose the level you want to play: "))
+        if self.enter_number == 1:
+            self.easy_lavel = r.sample(list(self.data.items()), 3)
+            print("------ You selected Easy level ----")
+            print("Remember the Fruits Name with their corresponding numbers : ")
+            for key, val in self.easy_lavel:
+                print(f"{val} {key}")
+            print("  ")
+            self.testEnter = input("Ready for test enter Yes/No : ")
 
-# class Game:
-#     def 
+            # print("self.easy_lavel => ", self.easy_lavel)
+
+            fruit, number = r.choice(self.easy_lavel)
+            # print("fruit => ", fruit)
+            # print("number => ", number)
+
+            if self.testEnter.lower() == "yes":
+                self.answer = input(f"What was the number of {fruit}: ")
+                # print("Getff", self.answer)
+                if self.answer == str(number):
+                    print("Correct answer !")
+                    self.score +=1
+                    print(f"You have earned {self.score} points")
+                else:
+                    print("Wrong answer! Try again.")
+
+                
+
+game_obj = Game()
+game_obj.choose(fruit_dict)
+
