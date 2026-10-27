@@ -51,9 +51,14 @@ class Game:
                     elif self.play_continue == 2:
                         print("Thanks !!")
                         break
+                    # else:
+                    #     print("Invalid Input")
+                    #     break
             else:
                 print("Wrong answer! Try again.")
+                print(" ")
                 self.play_continue = int(input("Press 1 to continue or 2 to exit: "))
+                print(" ")
                 self.repeatLavel()
         elif self.testEnter.lower() == "no":
             print("You are exit the game")
@@ -86,10 +91,3 @@ class Game:
 
 game_obj = Game()
 game_obj.choose(fruit_dict)
-
-
-# try:
-#     a=5/0
-# except Exception as e :
-#     print(e)
-
