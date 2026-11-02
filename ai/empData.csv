@@ -1,0 +1,6 @@
+emp_id,emp_name,destination,age,qualification,interview_score,result
+1,Sunny,Data Science,29,Diploma(CSE),10,Pass
+2,Sandy,Agentic AI,26,MCA,9,Fail
+3,Sunil,Data Analysis,24,M.Sc,7,Fail
+4,Ravi,AI,37,PGDCA,9,Pass
+5,Triyaansh,JavaScript Devloper,29,B-Tech,10,Pass
