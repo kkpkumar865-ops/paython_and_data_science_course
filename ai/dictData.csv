@@ -4,3 +4,5 @@ emp_id,emp_name,destination,age,qualification,interview_score,result
 3,Triyaansh,Java Devloper,3,PGDCA,10,Pass
 4,Anuradha,Node Devloper,27,BCA,9,Pass
 5,Jagveer,Python Devloper,19,M.sc,7,Fail
+6,Sanddep,Admin,30,B.sc,6,Fail
+7,Gurjeet,Software Engineer,28,M-tech,9,Pass
