@@ -1,0 +1,4 @@
+1. Learn Paython
+2. Learn Pandas libarary
+3. Learn Matplotlib libarary
+3. Learn Seaborn libarary
