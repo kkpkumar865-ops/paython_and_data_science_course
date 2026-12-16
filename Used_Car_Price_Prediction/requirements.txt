@@ -1,0 +1,53 @@
+Step 5. Understand our prediction target
+    data["price"].describe()
+
+Our target variable:
+    - Features (X): Car-related information.
+    - Target (y): price.
+    - ML problem: Supervised Learning.
+    - Algorithm category: Regression.
+
+First We complete 8 inspections
+    1. data.shape
+    2. data.info()
+    3. data.isnull().sum()
+    4. data.duplicated().sum()
+    5. data["price"].describe()
+
+
+5. Understanding target variable — price
+    - Ye hamare complete project ka sabse important column hai.
+
+
+Formuls
+F. Interquartile Range (IQR)
+    Formula: IQR = Q3-Q1
+
+    We get data 
+ Q3 75% = 49900
+ Q1 25% = 17000
+    IQR = 49900 - 17000
+    IQR = 32900
+
+Basis of IQR on potentail outlier boundaries calculate 
+        Lower = Q1 - 1.5(IQR)
+        Upper = Q3 + 1.5(IQR)
+
+Result 
+    - Lower Boundary = -32350
+    - Upper Boundary = 99250
+
+Overall Finding Data results
+
+Data Analysis                                Result                                        Observation
+1. Total Data Records                        188,533                                       Large dataset
+2. Total Data Columns                        13                                            12 Input candidates + target
+3. Missing fuel_type values                  2.70%                                         Needs Investigation
+4. Missing accident columns values           1.30%                                         Needs Investigation
+4. Missing clean_title columns values        11.36%                                        Highest missing percentage
+5. Duplicate rows                            0                                             No exact duplicates
+6. Data Mean price                           43,878                                        Average
+7. Data Median Price                         30,825                                        Middle value
+8. Data Maximum                              2954,083                                      Extreme value candidate
+
+
